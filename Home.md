@@ -1,1 +1,2 @@
-Welcome to the GetMsSqlDump wiki!
+Contents
+* [[FAQ]]
